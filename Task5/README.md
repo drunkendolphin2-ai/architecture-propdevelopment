@@ -1,0 +1,1 @@
+Нужен minikube с CNI
