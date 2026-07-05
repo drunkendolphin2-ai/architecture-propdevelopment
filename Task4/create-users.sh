@@ -1,9 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Создаёт пользователей Kubernetes через клиентские сертификаты Minikube.
-# Группа пользователя задаётся через поле O в сертификате и используется в RoleBinding/ClusterRoleBinding.
-
 CERT_DIR="${CERT_DIR:-./certs}"
 MINIKUBE_DIR="${MINIKUBE_DIR:-$HOME/.minikube}"
 CLUSTER_NAME="${CLUSTER_NAME:-minikube}"

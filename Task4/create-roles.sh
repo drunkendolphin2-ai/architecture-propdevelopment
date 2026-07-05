@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Создаёт namespaces, Role и ClusterRole для RBAC PropDevelopment.
 
 NAMESPACES=(sales housing finance data smart-home)
 SENSITIVE_NAMESPACES=(housing smart-home)

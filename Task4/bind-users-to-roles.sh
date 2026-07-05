@@ -1,9 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Связывает группы пользователей с ролями.
-# Привязки выполняются к группам, а не к отдельным пользователям.
-
 kubectl apply -f - <<'YAML'
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
